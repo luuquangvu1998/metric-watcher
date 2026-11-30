@@ -2,17 +2,17 @@
   "day": "2026-11-30",
   "wallets": {
     "0x25cc275cfe3cce1700e816e00d4cd1f60872038a": {
-      "last_block": 126191737,
-      "total_count": 102,
-      "total_volume": 424297.41,
+      "last_block": 126498980,
+      "total_count": 104,
+      "total_volume": 434765.93,
       "since": "23/10/2026",
-      "day_count": 0,
-      "day_volume": 0.0,
+      "day_count": 2,
+      "day_volume": 10468.52,
       "started": true,
       "rescan_done": 108361076
     },
     "0xfa68ac3fd61396f478135d0018eb19c9b9ccd1dc": {
-      "last_block": 126191755,
+      "last_block": 126498998,
       "total_count": 5,
       "total_volume": 11927.14,
       "since": "10/11/2026",
@@ -22,12 +22,12 @@
       "rescan_done": 110000000
     },
     "0xfa68ac3fd61396f478135d0018eb19c9b9ccd1dc@ethereum": {
-      "last_block": 26525054,
-      "total_count": 8,
-      "total_volume": 36198.41,
+      "last_block": 26527927,
+      "total_count": 10,
+      "total_volume": 42844.39,
       "since": "10/11/2026",
-      "day_count": 0,
-      "day_volume": 0.0,
+      "day_count": 2,
+      "day_volume": 6645.98,
       "started": true
     }
   },
@@ -47,6 +47,7 @@
     "ethereum:0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2": "InitializableImmutableAdminUpgradeabilityProxy",
     "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea": "BeaconProxy",
     "0xd5f3879160bc7c32ebb4dc785f8a4f505888de68": "BeaconProxy",
-    "ethereum:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "WETH9"
+    "ethereum:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "WETH9",
+    "ethereum:0xffc65b3bef0544b2dbfa40deea02c61f60397958": "MetricOmmPoolLiquidityAdder"
   }
 }
