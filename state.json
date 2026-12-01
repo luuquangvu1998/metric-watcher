@@ -1,18 +1,18 @@
 {
-  "day": "2026-11-30",
+  "day": "2026-12-01",
   "wallets": {
     "0x25cc275cfe3cce1700e816e00d4cd1f60872038a": {
-      "last_block": 126498980,
-      "total_count": 104,
-      "total_volume": 434765.93,
+      "last_block": 126963192,
+      "total_count": 106,
+      "total_volume": 445233.44,
       "since": "23/10/2026",
-      "day_count": 2,
-      "day_volume": 10468.52,
+      "day_count": 0,
+      "day_volume": 0.0,
       "started": true,
       "rescan_done": 108361076
     },
     "0xfa68ac3fd61396f478135d0018eb19c9b9ccd1dc": {
-      "last_block": 126498998,
+      "last_block": 126963221,
       "total_count": 5,
       "total_volume": 11927.14,
       "since": "10/11/2026",
@@ -22,12 +22,12 @@
       "rescan_done": 110000000
     },
     "0xfa68ac3fd61396f478135d0018eb19c9b9ccd1dc@ethereum": {
-      "last_block": 26527927,
+      "last_block": 26531929,
       "total_count": 10,
       "total_volume": 42844.39,
       "since": "10/11/2026",
-      "day_count": 2,
-      "day_volume": 6645.98,
+      "day_count": 0,
+      "day_volume": 0.0,
       "started": true
     }
   },
