@@ -1,18 +1,18 @@
 {
-  "day": "2026-12-12",
+  "day": "2026-12-13",
   "wallets": {
     "0x25cc275cfe3cce1700e816e00d4cd1f60872038a": {
       "last_block": 135957587,
-      "total_count": 150,
-      "total_volume": 678515.86,
+      "total_count": 156,
+      "total_volume": 710416.9,
       "since": "23/10/2026",
-      "day_count": 5,
-      "day_volume": 26126.79,
+      "day_count": 0,
+      "day_volume": 0.0,
       "started": true,
       "rescan_done": 108361076
     },
     "0xfa68ac3fd61396f478135d0018eb19c9b9ccd1dc": {
-      "last_block": 135957632,
+      "last_block": 136418336,
       "total_count": 5,
       "total_volume": 11927.14,
       "since": "10/11/2026",
@@ -22,7 +22,7 @@
       "rescan_done": 110000000
     },
     "0xfa68ac3fd61396f478135d0018eb19c9b9ccd1dc@ethereum": {
-      "last_block": 26605598,
+      "last_block": 26615074,
       "total_count": 13,
       "total_volume": 49332.27,
       "since": "10/11/2026",
@@ -51,6 +51,8 @@
     "ethereum:0xffc65b3bef0544b2dbfa40deea02c61f60397958": "MetricOmmPoolLiquidityAdder",
     "ethereum:0x2260fac5e5542a773aa44fbcfedf7c193bc2c599": "WBTC",
     "0x117cc2133c37b721f49de2a7a74833232b3b4c0c": "BeaconProxy",
-    "ethereum:0xe9c19e5bd10e5096519fe1d2a9d783f79b8211da": "MetricOmmPool"
+    "ethereum:0xe9c19e5bd10e5096519fe1d2a9d783f79b8211da": "MetricOmmPool",
+    "ethereum:0x72934cd27c70f69c55371ee5c744b27a758882e2": "TransparentUpgradeableProxy",
+    "ethereum:0x0000000000001ff3684f28c67538d4d072c22734": "AllowanceHolder"
   }
 }
