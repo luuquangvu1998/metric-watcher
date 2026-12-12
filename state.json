@@ -1,18 +1,18 @@
 {
-  "day": "2026-12-11",
+  "day": "2026-12-12",
   "wallets": {
     "0x25cc275cfe3cce1700e816e00d4cd1f60872038a": {
-      "last_block": 135363186,
-      "total_count": 144,
-      "total_volume": 647124.2,
+      "last_block": 135957587,
+      "total_count": 150,
+      "total_volume": 678515.86,
       "since": "23/10/2026",
-      "day_count": 0,
-      "day_volume": 0.0,
+      "day_count": 5,
+      "day_volume": 26126.79,
       "started": true,
       "rescan_done": 108361076
     },
     "0xfa68ac3fd61396f478135d0018eb19c9b9ccd1dc": {
-      "last_block": 135363200,
+      "last_block": 135957632,
       "total_count": 5,
       "total_volume": 11927.14,
       "since": "10/11/2026",
