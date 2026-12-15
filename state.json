@@ -1,8 +1,8 @@
 {
-  "day": "2026-12-14",
+  "day": "2026-12-15",
   "wallets": {
     "0x25cc275cfe3cce1700e816e00d4cd1f60872038a": {
-      "last_block": 137750964,
+      "last_block": 138485443,
       "total_count": 162,
       "total_volume": 742317.94,
       "since": "23/10/2026",
@@ -12,7 +12,7 @@
       "rescan_done": 108361076
     },
     "0xfa68ac3fd61396f478135d0018eb19c9b9ccd1dc": {
-      "last_block": 137750983,
+      "last_block": 138485453,
       "total_count": 5,
       "total_volume": 11927.14,
       "since": "10/11/2026",
@@ -22,9 +22,9 @@
       "rescan_done": 110000000
     },
     "0xfa68ac3fd61396f478135d0018eb19c9b9ccd1dc@ethereum": {
-      "last_block": 26627651,
-      "total_count": 13,
-      "total_volume": 49332.27,
+      "last_block": 26634072,
+      "total_count": 14,
+      "total_volume": 49573.59,
       "since": "10/11/2026",
       "day_count": 0,
       "day_volume": 0.0,
@@ -54,6 +54,7 @@
     "ethereum:0xe9c19e5bd10e5096519fe1d2a9d783f79b8211da": "MetricOmmPool",
     "ethereum:0x72934cd27c70f69c55371ee5c744b27a758882e2": "TransparentUpgradeableProxy",
     "ethereum:0x0000000000001ff3684f28c67538d4d072c22734": "AllowanceHolder",
-    "0xfbe0c77e5ac02bad241fd430307478eb91a8a92b": ""
+    "0xfbe0c77e5ac02bad241fd430307478eb91a8a92b": "",
+    "ethereum:0xfbe0c77e5ac02bad241fd430307478eb91a8a92b": "MetricOmmSimpleRouter"
   }
 }
