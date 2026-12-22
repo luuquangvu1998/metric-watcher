@@ -2,7 +2,7 @@
   "day": "2026-12-22",
   "wallets": {
     "0x25cc275cfe3cce1700e816e00d4cd1f60872038a": {
-      "last_block": 143697774,
+      "last_block": 143841873,
       "total_count": 162,
       "total_volume": 742317.94,
       "since": "23/10/2026",
@@ -12,7 +12,7 @@
       "rescan_done": 108361076
     },
     "0xfa68ac3fd61396f478135d0018eb19c9b9ccd1dc": {
-      "last_block": 143697792,
+      "last_block": 143841879,
       "total_count": 5,
       "total_volume": 11927.14,
       "since": "10/11/2026",
@@ -22,7 +22,7 @@
       "rescan_done": 110000000
     },
     "0xfa68ac3fd61396f478135d0018eb19c9b9ccd1dc@ethereum": {
-      "last_block": 26682143,
+      "last_block": 26683527,
       "total_count": 15,
       "total_volume": 51805.32,
       "since": "10/11/2026",
